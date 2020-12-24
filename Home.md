@@ -9,4 +9,7 @@ Below is a list of this Wiki's pages.
 ***
 Blocks added by ATBYW : 
 
+* [Terracotta Stairs & Slabs](https://github.com/Azagwen/ATBYW/wiki/Terracotta-Variants)
+* [Terracotta Bricks, Bricks Stairs, Bricks slabs & Bricks walls](https://github.com/Azagwen/ATBYW/wiki/Terracotta-Bricks)
+
 Items added by ATBYW : 
