@@ -8,9 +8,10 @@ Below is a list of this Wiki's pages.
 
 ## Blocks added by ATBYW : 
 
-* [Terracotta Stairs & Slabs](https://github.com/Azagwen/ATBYW/wiki/Terracotta-Variants)
-* [Terracotta Bricks, Bricks Stairs, Bricks slabs & Bricks walls](https://github.com/Azagwen/ATBYW/wiki/Terracotta-Bricks)
-* ["Ground" Stairs and Slabs](https://github.com/Azagwen/ATBYW/wiki/Ground-Stairs-and-Slabs)
-* [Flower Pull Switches](https://github.com/Azagwen/ATBYW/wiki/Flower-Pull-Switches)
+* [ Terracotta Stairs & Slabs ](https://github.com/Azagwen/ATBYW/wiki/Terracotta-Variants)
+* [ Terracotta Bricks, Bricks Stairs, Bricks slabs & Bricks walls ](https://github.com/Azagwen/ATBYW/wiki/Terracotta-Bricks)
+* [ "Ground" Stairs and Slabs ](https://github.com/Azagwen/ATBYW/wiki/Ground-Stairs-and-Slabs)
+* [ Flower Pull Switches ](https://github.com/Azagwen/ATBYW/wiki/Flower-Pull-Switches)
+* [ Fence Doors ](https://github.com/Azagwen/ATBYW/wiki/Fence-Doors)
 
 ## Items added by ATBYW : 
