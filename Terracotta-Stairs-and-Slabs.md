@@ -1,6 +1,6 @@
-## Terracotta Variants
+## Terracotta Stairs and Slabs
 
-Terracotta Variants include stairs and slab variants of Vanilla Terracotta, They are decorative Blocks aiming to procure more building blocks for Builders.
+Terracotta stairs and slab are variants of Vanilla Terracotta, They are decorative Blocks aiming to procure more building blocks for Builders.
 
 ### In-game Appearance 
 
