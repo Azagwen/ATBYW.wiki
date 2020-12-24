@@ -1,5 +1,5 @@
 Blocks : 
-* [ Terracotta Stairs and Slabs](https://github.com/Azagwen/ATBYW/wiki/Terracotta-Variants)
+* [ Terracotta Stairs and Slabs](https://github.com/Azagwen/ATBYW/wiki/Terracotta-Stairs-and-Slabs)
 * [ Terracotta Bricks Variants](https://github.com/Azagwen/ATBYW/wiki/Terracotta-Bricks)
 * [ Fence Doors ](https://github.com/Azagwen/ATBYW/wiki/Fence-Doors)
 * [ Bookshelf Toggles ](https://github.com/Azagwen/ATBYW/wiki/Bookshelf-Toggles)
