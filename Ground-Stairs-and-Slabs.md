@@ -34,7 +34,7 @@ They aim to procure more building blocks for Builders.
 
 Grass and Mycelium Stairs and slabs will naturally spread over to their dirt counterpart, and to vanilla dirt as well. 
 
-Vanilla Grass and Mycelium as well will naturally grow onto dirt stairs and slabs.
+Vanilla Grass and Mycelium will naturally grow onto dirt stairs and slabs as well.
 
 ***
 
