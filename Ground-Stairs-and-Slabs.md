@@ -42,5 +42,6 @@ Vanilla Grass and Mycelium as well will naturally grow onto dirt stairs and slab
 
 They can be crafted like regular stone stairs and slabs are crafted (as seen below).
 
-<img src="" alt="Stonecutter." width=30%>
-<img src="" alt="Crafting Table." width=50%>
+<img src="https://raw.githubusercontent.com/Azagwen/ATBYW/master/src/main/resources/assets/curseforge/wiki/ground_stairs_slabs_stonecutting.gif" alt="Stonecutter." width=31.5%>
+<img src="https://raw.githubusercontent.com/Azagwen/ATBYW/master/src/main/resources/assets/curseforge/wiki/ground_stairs.gif" alt="Crafting Table." width=30%>
+<img src="https://raw.githubusercontent.com/Azagwen/ATBYW/master/src/main/resources/assets/curseforge/wiki/ground_slabs.gif" alt="Crafting Table." width=30%>
