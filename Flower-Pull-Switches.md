@@ -31,3 +31,9 @@ Once pulled they will produce 6 clicking sounds and slowly go back into the grou
 ### Recipes
 
 <img src="https://raw.githubusercontent.com/Azagwen/ATBYW/master/src/main/resources/assets/curseforge/wiki/flower_pull_switches.gif" alt="Stonecutter." width=50%>
+
+### Miscellaneous 
+
+Flower switch loosing power as it retracts.
+
+<img src="https://raw.githubusercontent.com/Azagwen/ATBYW/master/src/main/resources/assets/curseforge/wiki/O53KhiYj1k.gif" alt="Stonecutter." width=50%>
