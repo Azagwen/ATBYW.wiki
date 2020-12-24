@@ -1,8 +1,17 @@
 ## Terracotta Bricks
 
-<img src="https://raw.githubusercontent.com/Azagwen/ATBYW/master/src/main/resources/assets/curseforge/wiki/2020-12-24_02.52.39.png" alt="Terracotta Bricks colors." width=40%>
-
 Terracotta Bricks are a Brick variant of Vanilla Terracotta, They are decorative Blocks aiming to procure more building blocks for Builders.
+
+### In-game Appearance 
+
+<img src="https://raw.githubusercontent.com/Azagwen/ATBYW/master/src/main/resources/assets/curseforge/wiki/2020-12-24_02.52.39.png" alt="Terracotta Bricks colors." width=40%>
+<img src="https://raw.githubusercontent.com/Azagwen/ATBYW/master/src/main/resources/assets/curseforge/wiki/2020-12-24_03.17.58.png" alt="Terracotta Bricks colors." width=40%>
+<img src="https://raw.githubusercontent.com/Azagwen/ATBYW/master/src/main/resources/assets/curseforge/wiki/2020-12-24_03.18.05.png" alt="Terracotta Bricks colors." width=40%>
+<img src="https://raw.githubusercontent.com/Azagwen/ATBYW/master/src/main/resources/assets/curseforge/wiki/2020-12-24_04.06.03.png" alt="Terracotta Bricks colors." width=40%>
+
+***
+
+### Recipes
 
 They can be crafted the same way Stone Bricks are crafted (as seen below).
 
